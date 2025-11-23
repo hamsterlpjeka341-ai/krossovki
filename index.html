@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Sneakers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./assets/logo.jpg">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="logo" onclick="location.reload()">
+                <img src="./assets/logo.jpg" alt="logo">
+                <div class="logo-info">
+                    <h1>BEST SNEAKERS</h1>
+                    <h2>Магазин лучших кроссовок</h2>
+                </div>
+            </div>
+            <div class="menu" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav" id="navMenu">
+                <div class="nav-link">
+                    <img src="./assets/cart.svg" alt="cart">
+                    <a id="balance">1205 тг.</a>
+                </div>
+                <div class="nav-link" onclick="window.location.href='./fav/favorite.html'">
+                    <img src="./assets/favorite.svg" alt="favorite">
+                    <a>Закладки</a>
+                </div>
+                <div class="nav-link" onclick="window.location.href='./prof/profile.html'">
+                    <img src="./assets/profile.svg" alt="profile">
+                    <a>Профиль</a>
+                </div>
+            </div>
+        </header>
+
+        <hr>
+
+        <section class="hero">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <img class="badge-img" src="./assets/collaba.png" alt="collaba">
+                </div>
+                <div class="hero-text">
+                    <h1><span>Stan Smith</span>,<br>Forever!</h1>
+                    <a href="#shop">КУПИТЬ</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="slider">
+                    <img class="slide-img" src="./assets/first-bg.png" alt="">
+                    <img class="slide-img" src="./assets/first-bg2.png" alt="">
+                </div>
+                <div class="dots">
+                    <div class="dot dot-active"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop" id="shop">
+            <div class="shop-head">
+                <h1>Все кроссовки</h1>
+                <div class="search">
+                    <img src="./assets/search.svg" alt="">
+                    <input type="text" placeholder="Поиск...">
+                </div>
+            </div>
+            <div class="grid">
+                
+            </div>
+        </section>
+
+        <div class="overlay hidden"></div>
+        <div class="modal hidden">
+            <h2>Корзина</h2>
+            <div class="modal-items"></div>
+            <div class="summary">
+                <div class="sum-row">
+                    <span>Итого:</span>
+                    <b class="total">1205 тг.</b>
+                </div>
+                <div class="sum-row">
+                    <span>Налог 5%:</span>
+                    <b class="tax">1205 тг.</b>
+                </div>
+                <button class="checkout">Оформить заказ →</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
